@@ -1,1 +1,39 @@
-/* Start coding here */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sarabun;
+}
+
+header {
+  background-color: rgb(113, 165, 182);
+  padding: 30px;
+  margin-bottom: 30px;
+  border: none;
+}
+
+.blog-card {
+  background-color: lightgray;
+  border: 2px solid black;
+  margin: 30px 30px;
+  width: 30vw;
+}
+
+.card-title {
+  padding: 15px 15px 10px 15px;
+  font-size: 1.2rem;
+  width: 100%;
+}
+
+.card-img{
+  padding: 0px 50px 10px 15px;
+  border: none;
+  width: 100%;
+}
+
+.card-description {
+  padding: 0px 10px 10px 15px;
+  border: none;
+  width: 100%;
+}
+
